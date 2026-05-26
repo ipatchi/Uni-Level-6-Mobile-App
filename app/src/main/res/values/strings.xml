@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Flashcard App</string>
+    <string name="id_hint">Id</string>
+    <string name="id_error_message">Id is blank</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="first_name_error_message">Firstname is blank</string>
+    <string name="surname_hint">Surname</string>
+    <string name="surname_error_message">Surname is blank</string>
+
+    <!-- Add Card Screen -->
+    <string name="add_card">Add Card</string>
+    <string name="question_hint">Question</string>
+    <string name="question_error_message">Question is blank</string>
+    <string name="answer_hint">Answer</string>
+    <string name="answer_error_message">Answer is blank</string>
+
+    <!-- Home Screen -->
+    <string name="student_home">Student Home</string>
+
+    <!-- Teacher Home Screen -->
+    <string name="teacher_home">Teacher Home</string>
+    <string name="view_card_button">Edit Card</string>
+    <string name="delete_card_button">Delete Card</string>
+    <string name="cancel_deletion_button">Cancel</string>
+    <string name="confirm_deletion_dialog_heading">Confirm card deletion?</string>
+    <string name="confirm_deletion_dialog_message">This will delete your card and all attempts. Are you sure you want to continue?</string>
+
+    <!-- Teacher Edit Card Screen -->
+    <string name="edit_card">Edit Card</string>
+    <string name="update_card_type_button">Change Card Type</string>
+    <string name="card_type_options">Card Types</string>
+    <string name="save_changes_to_card_button">Save Changes</string>
+    <string name="edit_question_text">Edit Question</string>
+    <string name="edit_answer_text">Edit Answer</string>
+    <string name="view_card">View Card</string>
+
+    <!-- LoginScreen -->
+    <string name="login_screen">Login Screen</string>
+    <string name="email">Email</string>
+    <string name="email_error_message">Please insert a valid email.</string>
+    <string name="password">Password</string>
+    <string name="password_error_message">Please insert a valid password</string>
+
+    <!-- Sign Up Screen -->
+    <string name="sign_up_screen">Sign Up Screen</string>
+    <string name="verify_email">Verify email</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="sign_up_button">Sign Up</string>
+
+    <!-- Buttons -->
+    <string name="add_card_button">Add</string>
+    <string name="back_button">Back</string>
+    <string name="submit_button">Submit</string>
+</resources>
